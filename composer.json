@@ -1,0 +1,53 @@
+{
+    "name": "krasnopyorovalex/informer",
+    "description": "send messages to messengers",
+    "keywords": [
+        "informer"
+    ],
+    "homepage": "https://github.com/krasnopyorovalex/informer",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Alexander Krasnopyorov",
+            "email": "krasnopyorovalex88@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "guzzlehttp/guzzle": "^7.0",
+        "vlucas/phpdotenv": "^5.6.1"
+    },
+    "require-dev": {
+        "roave/security-advisories": "dev-latest",
+        "phpunit/phpunit": "^10.3.2",
+        "spatie/ray": "^1.28"
+    },
+    "autoload": {
+        "files": [
+            "helpers.php"
+        ],
+        "psr-4": {
+            "Krasnopyorovalex\\Informer\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Krasnopyorovalex\\Informer\\Tests\\": "tests"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "test-coverage": "vendor/bin/phpunit --coverage",
+        "format": "vendor/bin/pint"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+
+            "phpstan/extension-installer": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

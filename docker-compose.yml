@@ -1,0 +1,9 @@
+services:
+  php-cli:
+    build:
+      context: .
+    volumes:
+      - ./:/app
+    environment:
+      PUID: 1000
+      XDEBUG_MODE: coverage
